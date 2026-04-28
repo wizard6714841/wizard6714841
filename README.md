@@ -9,7 +9,7 @@ I work mostly with C++, Python and GD Script.
 
 I have many Privat Repos just because I think the aren't ready for the Public by now but I want to Publish a few of them in the next few weeks.
 
-# Fun Facts:
+Fun Facts:
 - I'm mostly board in the Universty becaus I had a lot of that stuff in my Abitur but I still go to every Lecture.
 - Often I just forget to turn on music while Coding.
 - I don't like Coffee, Tea or Alcohol, it just dosn't taste good.
